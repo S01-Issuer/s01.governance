@@ -1,0 +1,8 @@
+cache
+out
+docs
+.DS_Store
+
+# Soldeer
+/dependencies
+.pre-commit-config.yaml
