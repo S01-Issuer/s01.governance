@@ -1,0 +1,14 @@
+name: Package Release
+concurrency:
+  group: package-release-${{ github.ref }}
+  cancel-in-progress: false
+on:
+  push:
+    branches:
+      - main
+jobs:
+  release:
+    uses: rainlanguage/rainix/.github/workflows/rainix-autopublish.yaml@main
+    with:
+      soldeer-package: s01-governance
+    secrets: inherit

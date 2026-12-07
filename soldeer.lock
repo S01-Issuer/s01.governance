@@ -1,0 +1,20 @@
+[[dependencies]]
+name = "forge-std"
+version = "1.17.0"
+url = "https://soldeer-revisions.s3.amazonaws.com/forge-std/1_17_0_01-10-2026_10:59:49_forge-std-1.17.zip"
+checksum = "a77ad38d5fbef0ec10d1f4d191698e5fbaa2bffbee5d1aced91a39da5e9b908c"
+integrity = "fa706c8a7caf3426c90f75e6aafa3224b0a6c899b490800cf6944e4ec42f9344"
+
+[[dependencies]]
+name = "rain-deploy"
+version = "0.1.51"
+url = "https://soldeer-revisions.s3.amazonaws.com/rain-deploy/0_1_51_07-12-2026_16:27:51_rain.zip"
+checksum = "d2b7ac7f28139a6af6e29b8eb9d5f6ff16e897918021c10faacd364ad746de1c"
+integrity = "9d65add4a5f8a490ea7046e639cf5307211722c148df51500b864c0b6dd963de"
+
+[[dependencies]]
+name = "safe-global-safe-smart-account"
+version = "1.4.1-3"
+url = "https://soldeer-revisions.s3.amazonaws.com/safe-global-safe-smart-account/1_4_1-3_04-10-2024_19:23:24_safe-global-safe-smart-account-1.4.zip"
+checksum = "c1a19ae2fbc8448d24b1f561f7f93072edf0b628b6acfc46369043131fd4ba93"
+integrity = "036adada50297472c6d8361056a7c8617f28013cb1989b37b389184cd3ca5336"
