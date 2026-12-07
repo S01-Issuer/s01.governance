@@ -71,9 +71,8 @@ library LibSafeInvariants {
     }
 
     function expectedGovernanceSafeAddress() internal pure returns (address) {
-        bytes32 salt = keccak256(
-            abi.encodePacked(keccak256(governanceSafeInitializer()), GOVERNANCE_SAFE_CREATION_SALT_NONCE)
-        );
+        bytes32 salt =
+            keccak256(abi.encodePacked(keccak256(governanceSafeInitializer()), GOVERNANCE_SAFE_CREATION_SALT_NONCE));
         // forge-lint: disable-next-line(unsafe-typecast)
         return address(
             uint160(
